@@ -93,11 +93,14 @@ public class Main {
           System.out.print("Product number: ");
           int n = sc.nextInt();
           sc.nextLine();
-        // TODO: check n is between 1 and count (and the array is not full)
-        // TODO: create a copy of products[n - 1] with the copy constructor,
-        //       add " (copy)" to the copy's name, store it at
-        //       products[count] and increase coun   break;
-        case 0:
+          if (n > 0 && n <= count){
+            System.out.println("Cannot add quantity as product does not exist or quantity is less than 0");
+          } else {
+            products[count] =  new Product(products[n - 1]);
+            products[count].name = products[count].name + "(copy)";
+            count++;
+          }
+          case 0:
           System.out.println("Goodbye!");
           break;
       }
