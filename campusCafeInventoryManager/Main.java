@@ -29,7 +29,7 @@ public class Main {
                     System.out.print("Quantity: ");
                     int quantity = sc.nextInt();
                     sc.nextLine();
-                    if (count > 10)
+                    if (count >= products.length)
                         System.out.println("Total products reached 10. Cannot add more.");
                     else if (price <= 0 || quantity < 0)
                         System.out.println("Price cannot be negative or quantity cannot be less than 1");
