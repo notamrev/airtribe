@@ -82,9 +82,12 @@ public class Main {
           System.out.print("Quantity to add: ");
           int extra = sc.nextInt();
           sc.nextLine();
-          // TODO: check num is between 1 and count and extra is above 0,
-          //       otherwise print an error; then add extra to the quantity
-          //       of products[num - 1]
+
+          if ((num > 0 && num <= count) && extra > 0){
+            System.out.println("Cannot add quantity as product does not exist or quantity is less than 0");
+          } else {
+            products[num - 1].quantity += extra;
+          }
           break;
         case 6:
           System.out.print("Product number: ");
